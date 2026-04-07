@@ -29,4 +29,4 @@ Each lemonade is split into 4 cards:
 Lemonade: Contains Lemonade, 
 Berry Lemonades: Contains Cherry, Cranberry, & Strawberry Lemonades,
 Fruit Lemonades: Contains Apple, Mandarin, & Pumpkin Lemonades,
-Berry Lemonades: Contains Carrot, Onion, & Potato Lemonades
+Root Lemonades: Contains Carrot, Onion, & Potato Lemonades
